@@ -1,1 +1,0 @@
-# Smart-City-Traffic-Accident-Prediction-System
